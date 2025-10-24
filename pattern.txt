@@ -1,0 +1,257 @@
+L pattern
+
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(j==0||i==6){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+U pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(j==0||i==6||j==8/2){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+T pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==0||j==2){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+I pattern
+
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==0||j==2||i==6){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+O pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==6||j==0||j==8/2||i==0){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+B pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==6||j==0||j==8/2||i==0||i==3){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+C pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==6||j==0||i==0){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+E pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(i==6||j==0||i==0||i==3){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+F pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(j==0||i==0||i==3){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+A pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<7;i++){
+        {
+            for(int j=0;j<5;j++){
+            if(j==0||i==0||i==3||j==8/2){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+H pattern
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<6;i++){
+        {
+            for(int j=0;j<8;j++){
+            if(j==0||j==7||i==4-i){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+    
+
+    return 0;
+}
+N pattern
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    for(int i=0;i<6;i++){
+        {
+            for(int j=0;j<8;j++){
+            if(j==0||j==7||i==j-1){
+                printf("*");
+            }
+            else{
+                printf(" ");
+            }
+            }
+        }
+        printf("\n");
+    }
+    
+
+    return 0;
+}
